@@ -44,10 +44,19 @@
     .ai-reply-title{font-size:15px;font-weight:750;color:#fff;margin-bottom:12px!important}
     .ai-display-bottom{padding-top:17px;text-align:right;font-size:11px;color:#8db1c7}
     @media(max-width:850px){.ai-grid{grid-template-columns:1fr;gap:30px}}
+  
+    .faq-list{display:grid;gap:12px;max-width:940px}
+    .faq-list details{background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 23px}
+    .faq-list summary{cursor:pointer;list-style:none;padding:19px 25px 19px 0;font-weight:700;color:var(--navy);position:relative}
+    .faq-list summary::-webkit-details-marker{display:none}
+    .faq-list summary:after{content:"+";position:absolute;right:0;top:15px;font-size:23px;font-weight:400;color:var(--teal)}
+    .faq-list details[open] summary:after{content:"−"}
+    .faq-list details p{font-size:14px;color:var(--muted);margin:0 0 21px}
+    .faq-list details[open] summary{border-bottom:1px solid var(--line);margin-bottom:15px}
   </style>
 </head>
 <body>
-  <header><div class="wrap top"><a class="brand" href="#start" aria-label="MaKoSynt Startseite">MaKo<span>Synt</span></a><nav aria-label="Seitennavigation"><a href="#funktionen">Funktionen</a><a href="#nutzen">Mehrwert</a><a href="#ki">KI-Assistenz</a><a href="#einsatz">Einsatzbereiche</a></nav></div></header>
+  <header><div class="wrap top"><a class="brand" href="#start" aria-label="MaKoSynt Startseite">MaKo<span>Synt</span></a><nav aria-label="Seitennavigation"><a href="#funktionen">Funktionen</a><a href="#nutzen">Mehrwert</a><a href="#ki">KI-Assistenz</a><a href="#einsatz">Einsatzbereiche</a><a href="#faq">FAQ</a></nav></div></header>
   <div class="hero" id="start"><div class="wrap hero-inner"><div><div class="eyebrow">Für alle, die Marktkommunikation nicht komplizierter machen wollen</div><h1>MaKo<span>Synt</span></h1><p class="tagline">Create · Edit · Validate</p><p class="lead"><strong>EDIFACT kann komplex sein. Die Arbeit damit muss es nicht.</strong></p><p style="color:#d4e4f2;font-size:17px;max-width:640px">Nachrichten erstellen, bearbeiten, anonymisieren und prüfen – ohne sich durch endlose Segmente und kryptische Codes kämpfen zu müssen. MaKoSynt verbindet fachliche Präzision mit einer Bedienung, die im Arbeitsalltag wirklich weiterhelfen soll.</p><a class="hero-cta" href="#funktionen">MaKoSynt kennenlernen <span aria-hidden="true">→</span></a></div><div class="hero-art" role="img" aria-label="Symbolische Darstellung einer EDIFACT-Nachricht"><span class="art-head">EDIFACT im Fokus</span><div class="code-row"><i></i><span>UNH+...+<b>UTILMD</b>'</span></div><div class="code-row"><i></i><span>BGM+...'</span></div><div class="code-row"><i></i><span>DTM+...'</span></div><div class="code-row"><i></i><span>RFF+...'</span></div><div class="code-row"><i></i><span>UNT+...'</span></div><div class="art-divider"></div><span class="art-ok">CREATE&nbsp;&nbsp; / &nbsp;&nbsp;EDIT&nbsp;&nbsp; / &nbsp;&nbsp;VALIDATE</span></div></div></div>
   <main>
     <section id="funktionen"><div class="wrap"><div class="section-intro"><p class="kicker">Create · Edit · Validate</p><h2>Eine Plattform. Drei starke Funktionen.</h2><p>Ob neue Testnachricht, gezielte Korrektur oder Fehlersuche: Statt zwischen unterschiedlichen Werkzeugen, Segmentlisten und Prüfwegen zu wechseln, soll alles an einem Ort zusammenkommen.</p></div><div class="grid">
@@ -68,6 +77,16 @@
        <div class="simple-card"><h3>Nachrichtenbearbeitung</h3><p>Bestehende Nachrichten kontrolliert anpassen und für den weiteren Arbeitsablauf bereitstellen.</p></div>
        <div class="simple-card"><h3>Einarbeitung und Orientierung</h3><p>Komplexe Nachrichtenstrukturen durch eine übersichtliche Darstellung leichter verstehen.</p></div>
     </div><p class="disclaimer">MaKoSynt befindet sich in Entwicklung. Die genannten Funktionen beschreiben das in der Projektsynopse festgelegte Zielbild, keine zugesicherte aktuelle Verfügbarkeit. Fachliche Prüfungen beziehen sich stets auf den tatsächlich abgedeckten und freigegebenen Regelumfang. Die KI-Unterstützung ist optional und unverbindlich.</p></div></section>
+
+    <section id="faq" class="band"><div class="wrap"><div class="section-intro"><p class="kicker">Häufige Fragen</p><h2>MaKoSynt auf den Punkt.</h2><p>Die wichtigsten Fragen zum geplanten Einsatz – verständlich und ohne technische Umwege.</p></div><div class="faq-list">
+      <details><summary>Was ist MaKoSynt?</summary><p>MaKoSynt ist eine spezialisierte Webanwendung für EDIFACT-Marktpartnernachrichten der deutschen Energiewirtschaft. Sie soll Nachrichtenerstellung, Bearbeitung und regelbasierte Prüfung in einer übersichtlichen Arbeitsoberfläche zusammenführen.</p></details>
+      <details><summary>Für wen ist die Anwendung gedacht?</summary><p>Für Fachanwender in Marktkommunikation, Abrechnung, Clearing, Softwareentwicklung und Testvorbereitung – unabhängig davon, welche ERP- oder Abrechnungssysteme ihr Unternehmen einsetzt.</p></details>
+      <details><summary>Kann ich eine bestehende EDIFACT-Datei importieren und bearbeiten?</summary><p>Ja, das gehört zum geplanten Funktionsumfang. Bestehende Dateien sollen eingelesen, einzelne Nachrichten und Felder verständlich dargestellt und Änderungen anschließend wieder als EDIFACT-Datei exportiert werden können.</p></details>
+      <details><summary>Was genau prüft der Validator?</summary><p>Vorgesehen sind Syntax-, Struktur- und nachrichtenbezogene Belegungsprüfungen im Umfang der jeweils freigegebenen Regeln. Die Anwendung soll konkrete Auffälligkeiten erklären und nicht abgedeckte Prüfungen kenntlich machen. Sie ersetzt keine Prüfung der tatsächlichen Versandberechtigung eines Marktpartners.</p></details>
+      <details><summary>Lassen sich Nachrichten für Tests anonymisieren?</summary><p>Eine optionale Anonymisierung für Testzwecke ist vorgesehen. Sie soll sensible Angaben durch geeignete Ersatzwerte ersetzen und dabei notwendige interne Zusammenhänge erhalten. Vor einem Einsatz mit realen Daten ist die konkrete Datenschutzwirkung zu überprüfen.</p></details>
+      <details><summary>Ist für die Nutzung eine KI notwendig?</summary><p>Nein. Erstellen, Bearbeiten und regelbasiertes Prüfen sollen unabhängig von KI funktionieren. Eine optionale KI-Fachassistenz ist als zusätzliche Hilfe für Erklärungen und fachliche Einordnungen vorgesehen; ihre Hinweise sind nicht verbindlich.</p></details>
+      <details><summary>Ist MaKoSynt bereits öffentlich verfügbar?</summary><p>Noch nicht. Die Seite stellt das geplante Produkt und sein vorgesehenes Einsatzspektrum vor. Einen verbindlichen Termin oder ein öffentliches Buchungsangebot gibt es derzeit nicht.</p></details>
+    </div></div></section>
   </main>
   <footer><div class="wrap"><div><strong>MaKoSynt – Create · Edit · Validate</strong><div>Ersteller und Herausgeber: Enrico Bringezu</div></div><div>Eigenständige Produktvorstellung für die deutsche Energie-Marktkommunikation</div></div></footer>
 </body>
